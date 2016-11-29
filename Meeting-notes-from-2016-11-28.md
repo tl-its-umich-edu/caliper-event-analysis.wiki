@@ -12,7 +12,7 @@
 * Topics within course, number of problems viewed (or attempted) by student
 
     This would serve as confirmation that students know how to use PR
-* If we can get the data table having(student_id, time, topic, question, response, is_response_correct, correct_answer) we can plot/analyse students performance with questions in a topic. This will help understanding patterns among the students which questions take more/less time etc.
+* If we can get the data table having `(student_id, time, topic, question, response, is_response_correct, correct_answer)` we can plot/analyse students performance with questions in a topic. This will help understanding patterns among the students which questions take more/less time etc.
 
 * When in term did student first use PR?
 * During term, how much is each topic used?
