@@ -6,6 +6,7 @@
 
         For example, the `.groupby()` method.
         See: http://pandas.pydata.org/pandas-docs/stable/groupby.html
+* matplotlib can be used for plotting graphs from the data 
 
 ## Problem Roulette Caliper event visualization ideas:
 * Topics within course, number of problems viewed (or attempted) by student
