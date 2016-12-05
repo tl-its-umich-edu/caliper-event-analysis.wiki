@@ -62,7 +62,7 @@ http://arc-ts.umich.edu/document/managing-software-with-lmod/
 For more information about using Python on Flux, please see
 http://arc-ts.umich.edu/software/python/
 
-3. Also, I see that you currently do not have a Flux allocation.  If you will only be using Data Science Platform (HDFS,
+I see that you currently do not have a Flux allocation.  If you will only be using Data Science Platform (HDFS,
 Hadoop, Spark, Pig, Hive, etc.) you do not need a Flux allocation, but you will need to request to be added to a Hadoop
 queue instead.  Otherwise, you will need to purchase a Flux allocation in order to run jobs on Flux.  To find out about
 purchasing a Flux allocation, please see the information in the red box at
