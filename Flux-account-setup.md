@@ -1,6 +1,16 @@
-1. One need to [create free Flux account](http://arc-ts.umich.edu/flux/using-flux/establishing-a-flux-allocation-and-creating-a-user-account/)
+## Create Flux account
 
-2. The following text are taken from my email 
+One need to [create free Flux account](http://arc-ts.umich.edu/flux/using-flux/establishing-a-flux-allocation-and-creating-a-user-account/)
+
+Free Flux account does not have a Flux allocation.  If you will only be using Data Science Platform (HDFS,
+Hadoop, Spark, Pig, Hive, etc.) you do not need a Flux allocation, but you will need to request to be added to a Hadoop
+queue instead.  Otherwise, you will need to purchase a Flux allocation in order to run jobs on Flux.  To find out about
+purchasing a Flux allocation, please see the information in the red box at
+http://arc-ts.umich.edu/systems-and-services/flux/
+
+## Set right Python environment
+
+Following text is taken from arc-ts support email:
 
 Please run the command
 
@@ -62,8 +72,22 @@ http://arc-ts.umich.edu/document/managing-software-with-lmod/
 For more information about using Python on Flux, please see
 http://arc-ts.umich.edu/software/python/
 
-I see that you currently do not have a Flux allocation.  If you will only be using Data Science Platform (HDFS,
-Hadoop, Spark, Pig, Hive, etc.) you do not need a Flux allocation, but you will need to request to be added to a Hadoop
-queue instead.  Otherwise, you will need to purchase a Flux allocation in order to run jobs on Flux.  To find out about
-purchasing a Flux allocation, please see the information in the red box at
-http://arc-ts.umich.edu/systems-and-services/flux/
+## On Display setting
+
+`RuntimeError: Invalid DISPLAY variable`
+
+The error message says that the DISPLAY environment variable is not valid.  This is in the context of trying to create a
+QT application object.  As you know, QT is a GUI toolkit for X Windows and other graphical environments.
+
+When you connected to the Flux login node, did you enable X forwarding?  If not, do so and you should then be able to
+start graphical applications.  How you do so will depend on whether you are connect via SSH or PuTTY, as well as which
+operating system your local computer is running.  If you would like instructions for how to connect with X forwarding
+enabled, please let me know what operating system your computer is running.
+
+Please note that due to limitations in X Windows itself, responsiveness of GUI applications that use X forwarding may be
+poor -- and, if you are connected through the U-M VPN, performance may be bad enough to be unacceptable.  For better
+performance, I recommend using VNC instead (see http://arc-ts.umich.edu/arc-connect/ ), but in order to use VNC you will
+need to purchase a Flux allocation.  You will also need to purchase a Flux allocation if you will be doing any computing
+on Flux, as the login nodes are only for managing data, software, and jobs.
+
+Please let me know if you have any questions.
