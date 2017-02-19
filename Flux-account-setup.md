@@ -10,7 +10,7 @@ http://arc-ts.umich.edu/systems-and-services/flux/
 
 ## Login into Flux Account
 
-Type: ssh -l uniqname flux-login.arc-ts.umich.edu [replacing your uniqname in the command]
+`ssh -l uniqname flux-login.arc-ts.umich.edu` [replacing your uniqname in the command]
 
 ## Set right Python environment
 
